@@ -10,7 +10,7 @@
 // ***********************operation**************************
 // let no = 10
 // let negValue = -no
-// console.log(negValue)   
+// console.log( negValue)   
 
 
 // increment
