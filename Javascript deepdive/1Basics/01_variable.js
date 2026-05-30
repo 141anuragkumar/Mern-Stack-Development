@@ -4,4 +4,4 @@ let accountEmail = "anueagk@gmail.com"
 var accountPassword = "1111"
 accountCity = "Rudauli"
 
-console.table([accountId,accountEmail,accountPassword,accountCity])
+console.table([accountId,accountEmail,accountPassword,accountCity]) 
