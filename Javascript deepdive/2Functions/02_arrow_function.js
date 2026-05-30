@@ -17,7 +17,7 @@
 // ==========================================================================
 // basically esko use karte hai function ko choota,kam aur fast code ko likhne kea lea ye ek modern tarika hai function ko likhne ka 
 
-// ⭐arrow function (=>)
+// ⭐arrow function (=>) 
 
     // normal function :- 
                 //   const addTwo = function(num1,num2){
