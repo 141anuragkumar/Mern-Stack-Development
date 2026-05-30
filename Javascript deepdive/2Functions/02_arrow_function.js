@@ -15,6 +15,7 @@
 
 
 // ==========================================================================
+// basically esko use karte hai function ko choota,kam aur fast code ko likhne kea lea ye ek modern tarika hai function ko likhne ka 
 
 // ⭐arrow function (=>)
 
@@ -28,5 +29,5 @@
                     //   New method to using ⭐Arrow function
 
     // New way :- 
-                  const addTwo = (num1 , num2) => (num1 + num2)
-                  console.log(addTwo(5,50))
+                //   const addTwo = (num1 , num2) => (num1 + num2)
+                //   console.log(addTwo(5,50)) 
