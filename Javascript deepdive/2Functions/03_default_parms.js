@@ -20,4 +20,4 @@ function studentDetail(name ="Unknown",age = 21,city = "delhi"){
 // console.log(studentDetail("Anurag",25,"Noida"))
 
 // ------------------------OR-------------------------
-console.log(studentDetail()) //ab yeh default value le lega aur print karega "Unknown | 21 | delhi"
+console.log(studentDetail())  //ab yeh default value le lega aur print karega "Unknown | 21 | delhi"
