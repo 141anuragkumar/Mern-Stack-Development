@@ -9,4 +9,4 @@ let anotherName = myname
 myName = "xyz"
 
 console.log(myName)
-console.log(anotherName)
+console.log(anotherName) 
