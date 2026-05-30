@@ -34,7 +34,22 @@
 
 // =======================================================================================================
 // send login message 
-    function loginMessage(userName){
-        return `${userName} welcome you are logged in`
+    // function loginMessage(userName){
+    //     return `${userName} welcome you are logged in`
+    // }
+    // console.log(loginMessage("Anurag"))
+
+      //    ================================================
+// agar user koe value pass hi naa kare matlab user login karte samay koe naam hi na enter kare
+    function userLoginMessage(userName = "User"){
+        if(!userName){
+            console.log("Please enter user name")
+            return
+        }
+        return `${userName} are logged in`
+        
     }
-    console.log(loginMessage("Anurag"))
+    // console.log(userLoginMessage()) //if user not enter any name then it will print "User are logged in"
+    console.log(userLoginMessage("Anurag")) //if user enter name then it will print "Anurag are logged in"
+    // 
+// ===========================================================================================================
