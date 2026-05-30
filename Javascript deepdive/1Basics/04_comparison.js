@@ -4,4 +4,4 @@
 // means of === 
 // it is not check only value but also check type of value like it int,string,boolean etc
 console.log(12 === 12);//true
-console.log("12" === 12);//false
+console.log("12" === 12);// false
