@@ -53,12 +53,12 @@
 //     age : 21,
 // }
 // console.log(myfunc)
-// console.log(myObj)
+// console.log(myObj )
 
 
 const myFunction = function(){
     console.log("This is a function")
 
 }
-console.log(typeof myFunction)
+console.log(typeof myFunction) 
 
