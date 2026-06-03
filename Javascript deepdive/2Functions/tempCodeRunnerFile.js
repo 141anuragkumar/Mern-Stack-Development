@@ -1,3 +1,5 @@
-ction buyfruit(...fruits){
-//     return `${fruits}`
+
+// {
+//     var num = 10
 // }
+// console.log(nu

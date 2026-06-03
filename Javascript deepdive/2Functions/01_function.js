@@ -1,4 +1,4 @@
-// finction is just like a package of code which can reuse again and again
+// function is just like a package of code which can reuse again and again
 //  like  :-
         //   console.log("Hello");
         //   console.log("My");
