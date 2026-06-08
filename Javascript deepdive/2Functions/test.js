@@ -19,9 +19,9 @@
 
 // ==================================Medium Level==========================
 
-{
+// {
     // var num = 10
-}
+// }
 // console.log(num) //no block scoped (eska matlab ye hai ki ye hai ki function ke andar aur bahar dono jagah per proper work karega  authentication week)
 
 // {
@@ -46,7 +46,34 @@
 // console.log(intro())
 
 
-function Multi(a,b){
-    return a*b;
-}
-console.log(multi(2,6))
+// function multi(a,b){
+//     return a*b;
+// }
+// console.log(multi(2,6));
+
+// =================================use this =============================
+
+// const myDetail = {//normal function using "this"
+//     name : "Anurag",
+//     greet : function() {
+//         console.log("hello Mrs.," + this.name);
+//     }
+// };
+// myDetail.greet()
+
+// ----------------------------------------------
+
+// const myDetail = {//arrow function
+//     name : "Anuarg",
+//     greet : () =>{
+//         console.log( this.name)
+//     }
+// };
+// myDetail.greet()
+
+// -------------------------------rest parameter queestion---------------------
+// function myMarks(name,...marks){
+//     console.log(name + " you marks is updated");
+//     marks.forEach(mark => console.log("-> " + mark))
+// }
+// myMarks("Anurag kumar",["Java",90],["Python",89],["Oops with java",76])
