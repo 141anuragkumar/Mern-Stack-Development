@@ -72,7 +72,3 @@
 // }
 // console.log(findmax(5,7,6,8,2,9))
 
-myarr = [0,1,2,5,4,3]
-myarr.unshift(5)
-myarr.shift()
-console.log(myarr)

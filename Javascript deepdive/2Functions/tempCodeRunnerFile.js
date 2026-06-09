@@ -1,1 +1,0 @@
-myDetail.greet()
