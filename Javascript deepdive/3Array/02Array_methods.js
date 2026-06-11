@@ -14,8 +14,8 @@ myarr = [0,1,2,5,4,3]
 //======================================================================= 
 
 // Que :- adding two Array 
-const fruits = ["grapes","banana","pears","pomegranet"];
-const junkfood = ["pizza","burger","noodle","desert"];
+// const fruits = ["grapes","banana","pears","pomegranet"];
+// const junkfood = ["pizza","burger","noodle","desert"];
 
 // fruits.push(junkfood)
 
@@ -66,10 +66,37 @@ const junkfood = ["pizza","burger","noodle","desert"];
 // {title : 'book four',genre : 'science fiction',publish : 1999 , edition : 2017},
 // ];
 
-// // FindBook = book.filter( (bk) => bk.genre === 'Science')
+// let collection = book.filter ((bk) => bk.edition === 2014);
+// collection = book.filter ((bk) => {
+//     return bk.publish = 2000 && bk.edition === 2014 });
 
-// FindBook = book.filter( (bk) => {
-//     return  bk.publish < 2000 || bk.genre === 'Science fiction'
-// })
+// console.log(collection)
 
-// console.log(FindBook)
+
+// ===================================Map====================================== 
+// Exp :-1 
+// const myNumber = [1,2,3,4,5,6,7,8,9,10];
+
+// newNumber = myNumber.map ((num) => {return num +  10})
+
+// console.log(newNumber)
+ 
+// ----------------------------------
+// Exp:- 2 , conver into uppercase
+//  const name = ["hello","hii","call","all"];
+
+// upperCase = name.map((upper) => {return upper.toUpperCase()})
+
+// console.log(upperCase)
+
+// -------------------------------------
+// Exp :- multiply array with 10 and add with 1 to every elememnt 
+
+const number = [1,2,3,4,5,6,7,8,9,10];
+
+newNumber = number.map ((num) => num *10)
+.map ((num) => num + 1)
+// also filter <50
+.filter ((num) => num > 50)
+
+console.log("Desired Answer : ",newNumber)
