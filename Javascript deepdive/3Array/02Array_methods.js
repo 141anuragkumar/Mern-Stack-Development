@@ -50,6 +50,7 @@ myarr = [0,1,2,5,4,3]
 // ⭐ most important methods 
 // Filter | map | reduce 
 
+// ===================================Filter======================================== 
 // 1- filter 
 // const numbers = [1,2,3,4,5,6,7,8,9]
 
@@ -92,11 +93,54 @@ myarr = [0,1,2,5,4,3]
 // -------------------------------------
 // Exp :- multiply array with 10 and add with 1 to every elememnt 
 
-const number = [1,2,3,4,5,6,7,8,9,10];
+// const number = [1,2,3,4,5,6,7,8,9,10];
 
-newNumber = number.map ((num) => num *10)
-.map ((num) => num + 1)
-// also filter <50
-.filter ((num) => num > 50)
+// newNumber = number.map ((num) => num *10)
+// .map ((num) => num + 1)
+// // also filter <50
+// .filter ((num) => num > 50)
 
-console.log("Desired Answer : ",newNumber)
+// console.log("Desired Answer : ",newNumber)
+// newNumber = number.map((mapping) => mapping * 10)
+// .map((mapping) => mapping + 1)
+
+// console.log(newNumber)
+
+// ----------------------repeat------------
+
+
+// ======================================Reduce=============================== 
+
+// const number = [1,2,3];
+
+// newNumber = number.reduce(( accumulator,current) => accumulator + current,0)
+
+// console.log(newNumber)
+
+// --------------------------Revise Question------------------- 
+
+// --------------------------------------------
+
+// Exp :- Add element in shopping cart 
+
+const shoppingcart= [
+
+    {
+        itemName : "Pant",
+        price : 2000
+    },
+    {
+        itemName : "Shirt",
+        price : 900
+    },
+    {
+        itemName : "Tshirt",
+        price : 599
+    },
+]
+
+const Totalprice = shoppingcart.reduce((acc, curr) => acc + curr.price,0);
+
+console.log("pay :",Totalprice);
+
+// ------------------------------Revise Question--------------------- 
