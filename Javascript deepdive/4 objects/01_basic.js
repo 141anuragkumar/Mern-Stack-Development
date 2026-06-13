@@ -47,7 +47,7 @@ console.log("Employee name is : ",student["name"]) //bracket notation
 // }
 // console.log(student.hello())
 
-student.hello = function(){
-    console.log(`hello student, ${this.work_roll}`)
-}
-console.log(student.hello())
+// student.hello = function(){
+//     console.log(`hello student, ${this.work_roll}`)
+// }
+// console.log(student.hello());

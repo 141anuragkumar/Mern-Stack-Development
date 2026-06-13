@@ -12,12 +12,7 @@ const student = {
     mobile : 7355600000,
     email : "ak@gmail.com",
 }
-// const {location : city} = student; //object destructuring
-// console.log(city)
-
 const {name,age} = student; //object destructuring
-
-
-// console.log(name,age)
-
+console.log(name,age)
+            // or 
 console.log(age)
