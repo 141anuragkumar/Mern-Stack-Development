@@ -66,3 +66,43 @@
             // const[lat, lng] = getcoords();
             // console.log(lat);
             // console.log(lng);
+
+
+
+// ================================================Top question==================================================================
+
+// Que :- trace "mango" and "banana" from array and store in variable using array destructuring 
+// const fruits = ["apple","mango","banana","grapes"];
+// const [,,mango,banana,apple,,] = fruits;
+
+// console.log(mango); //mango         
+// console.log(banana); //banana 
+
+
+// -------------------------------------------- 
+// Que :- "default value" agar array main sirf ek element ho to b ka default 99 hona chaihea 
+// const arr = [42];
+// const [a,b=99] = arr;
+// console.log(a); //42
+// console.log(b); //99
+
+// -------------------------------------------- 
+// Que :- "rest" pahala element alag kero aur baki element ko alag array main store kero
+// const arr = [1,2,3,4,5]; 
+// const [first,...rest] = arr;
+// console.log(first); //1
+// console.log(rest); //[2,3,4,5]
+
+//  -------------------------------------------- 
+// Que :- "Swap" bina kisi third variable ke "x" aur "y" ke value swap kero
+// let x =10,y=20;
+// [x,y] = [y,x];
+// console.log("X : ",x); //20
+// console.log("Y : ",y); //10
+
+//  -------------------------------------------- 
+// Que :- "Nested Array" extract city and pin code
+data = ["Anurag",["Delhi",110001]];
+const [name,[city,pin]] = data;
+console.log("City : ",city) //delhi
+console.log("pin : ",pin) //110001
