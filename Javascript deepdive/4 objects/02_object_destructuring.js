@@ -13,6 +13,6 @@ const student = {
     email : "ak@gmail.com",
 }
 const {name,age} = student; //object destructuring
-console.log(name,age)
+console.log(name,age);
             // or 
-console.log(age)
+console.log(age);
