@@ -31,11 +31,11 @@
 
 // ----------------------------------------------- 
 // Exp 3:- object merge and override 
-// const obj1 = {name : "Anurag",job_id : 26665185};
-// const obj2 = {itemName : "Pant", price : 2000};
+const obj1 = {name : "Anurag",job_id : 26665185};
+const obj2 = {itemName : "Pant", price : 2000};
 
-// const total = {...obj1,...obj2};
+const total = {...obj1,...obj2};
 
-// console.log("your total :",total);
+console.log("your total :",total);
 
 // ------------------------------------------------- 

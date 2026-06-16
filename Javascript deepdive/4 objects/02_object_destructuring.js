@@ -1,8 +1,8 @@
-// ⭐why we need Object de-structure :- mann ko hamare pass babut saara data hai per humme kuch data hi extract kerna hai
-// to es case me hum sabko eksaath nahi extract kerva sakte to usko karne ke kea hum Object de-structure use akrte hai
+// ⭐why we need Object de-structure :- mann lo hamare pass babut saara data hai per humme kuch data hi extract kerna hai
+// to es case me hum sabko ek saath nahi extract kerva sakte to usko karne ke kea hum Object de-structure ka use akrte hai
 
 
-// ⭐ usually it is used for extrscting selecting element from objects 
+// ⭐ usually it is used for extrscting selective element element from objects 
 
 
 const student = {

@@ -102,7 +102,7 @@
 
 //  -------------------------------------------- 
 // Que :- "Nested Array" extract city and pin code
-data = ["Anurag",["Delhi",110001]];
-const [name,[city,pin]] = data;
-console.log("City : ",city) //delhi
-console.log("pin : ",pin) //110001
+// data = ["Anurag",["Delhi",110001]];
+// const [name,[city,pin]] = data;
+// console.log("City : ",city) //delhi
+// console.log("pin : ",pin) //110001
