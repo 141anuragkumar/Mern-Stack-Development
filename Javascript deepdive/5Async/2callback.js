@@ -19,4 +19,4 @@ calculator(5,5,sum)  //here sum us as a callback function because we are passing
 console.log("form submitted succesfully");
 setTimeout(() => {
     console.log("proceed to next");
-},3000)
+},3000) 
