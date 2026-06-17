@@ -28,6 +28,6 @@
     Price        : ${price}
     Quantity     : ${qty}
     
-    Total        : ${price+"," * qty}
+    Total        : ${price * qty}
   -------------------------------`
   console.log(invoice);

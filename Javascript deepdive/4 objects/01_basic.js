@@ -10,7 +10,7 @@
     // exp - console.log(student['name']);
 
 
-    // exp 1 :- stuent record
+    // exp 1 :- stuent record 
     const smbl = Symbol("key51");
     let student = {
 
