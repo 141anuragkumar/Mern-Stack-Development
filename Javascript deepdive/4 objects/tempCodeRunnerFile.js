@@ -1,1 +1,0 @@
-e.log(student);

@@ -15,10 +15,10 @@ console.log("hello world");
 console.log("hello world ")
 setTimeout(() => {
     console.log("delayed")
-},4000 );// conversion in 4 second in millisicond (4000 ms)
+},4000 );// conversion in 4 second in millisecond (4000 ms)
 
 console.log("hii");
-console.log("my self Anurag kumar")
+console.log("my self Anurag kumar");
 
 
 // now here 16 line take few seconds to execute, lekin compiler wait nahi karega usko execute karne ka 
