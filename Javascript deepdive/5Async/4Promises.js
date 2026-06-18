@@ -21,7 +21,7 @@
 
 // Exp - 
     // let Promise = new Promise((resolve,reject) => {
-    //     console.log("I am a promise");
+    //     console.log("I am a promise"); 
     //     reject("Some error are occurred");
     // });
 
