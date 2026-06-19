@@ -14,5 +14,5 @@ function api(){
 } 
 
 async function getWeatherData(){
-    await api();
+    await api(); 
 }
