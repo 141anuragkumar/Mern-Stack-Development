@@ -4,7 +4,7 @@
 // it is the solution of callback hell problem 
 
 // Syntax :- 
-// let promise = new promise((resolve,reject) => {...})
+// let promise = new promise((resolve,reject) => {...});
 // resolve and reject  is the two handeler 
 
 // ⭐ "promise" is the object
@@ -20,10 +20,10 @@
 
 
 // Exp - 
-    // let Promise = new Promise((resolve,reject) => {
-    //     console.log("I am a promise"); 
-    //     reject("Some error are occurred");
-    // });
+    let Promise = new Promise((resolve,reject) => {
+        console.log("I am a promise"); 
+        reject("Some error are occurred");
+    });
 
 const getPromise = () => {
     return new Promise((resolve,reject) => {
@@ -32,12 +32,12 @@ const getPromise = () => {
     });
 };
 
-let promise = getPromise();
-promise.then((res) => {
+let Promise = getPromise();
+Promise.then((res) => {
     console.log("promise fullfilled");
 });
 
-promise.catch((err) => {
+Promise.catch((err) => {
     console.log("rejected",err);
 });
 

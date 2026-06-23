@@ -1,3 +1,6 @@
+// -----------------------------------------------------Callback hell--------------------------------------------------------
+
+
 // ⭐ callback hell ek problem hai nested ka jub hum nested loop ka use karete to ye problem throw kert hai jise hum 
 // jisse hum callback hell kahate hai (17/06/2006,01:49Pm,gawn)
 
@@ -32,7 +35,7 @@ getData(1,() => {
         });
 
     });
-});
+// });
 
 // ⬆️  esko kahate hai nested callback 
 
