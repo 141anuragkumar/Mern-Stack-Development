@@ -57,5 +57,6 @@ async function parallel(){
     console.log(a,b);
     console.timeEnd("paralell"); 
 }
-sequential();
+sequential(); 
+
 parallel();
