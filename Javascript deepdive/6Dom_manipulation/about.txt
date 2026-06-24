@@ -1,1 +1,7 @@
 Dom manupulation is the main thing in web developement
+
+what is dom - suppose kero 1 page hai, us page ke andar bahut saara content likha hai aur to wah 
+saara content page per likha hua element hoga aur wah page 
+dom kahalayega.
+
+dom manipulation _ dom me kuch change kerna yahee hai "dom manipulation

@@ -55,7 +55,7 @@ async function parallel(){
     console.time("paralell");
     const [a,b] = await Promise.all([apiCall("ApI 1"),apiCall("API 2")]);
     console.log(a,b);
-    console.timeEnd("paralell");
+    console.timeEnd("paralell"); 
 }
 sequential();
 parallel();
