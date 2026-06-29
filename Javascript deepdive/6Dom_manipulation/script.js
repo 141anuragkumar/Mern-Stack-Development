@@ -24,3 +24,4 @@ resetBtn.addEventListener('click',function(){
     count = 0;
     updateDisplay();
 });
+// document.getElementById("incrementBtn")
