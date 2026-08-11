@@ -1,4 +1,4 @@
-// // in javascript various type od data type 
+// // in javascript various type of data type 
 // there are two :- @1-premitive(call by value)
 // 1. string
 // 2. number
@@ -8,7 +8,7 @@
 // 6. symbol
 // 7. bigint
 
-// @2- non-premitive or  reference(call by reference) 
+// @2- non-premitive or reference(call by reference) 
 // 1. object
 // 2. array
 // 3. function  
@@ -18,16 +18,16 @@
 // Q1 :- you want to verrify the data is correct or incorrect then 
 // const name = 'anurag'
 // const anotherNmae = 'anurag'
-// console.log(name == anotherNmae) //false    
+// console.log(name == anotherNmae) //false   
 
 // ----------------------------------bigint------------------
 // const bigint = 12312312313n
-// consile.log(bigint)
+// console.log(bigint)
 
 // -----------------------------------numbers---------------------------------------
-// const name = Symbol('12')
-// const anotherNmae = Symbol('11')
-// console.log(name == anotherNmae) //false    
+// const name = Symbol('11')
+// const anotherName = Symbol('11')
+// console.log(name == anotherName) //false 
 
 
 
@@ -56,9 +56,8 @@
 // console.log(myObj )
 
 
-const myFunction = function(){
-    console.log("This is a function")
+// const myFunction = function(){
+//     console.log("This is a function")
 
-}
-console.log(typeof myFunction) 
-
+// }
+// console.log(typeof myFunction) 
