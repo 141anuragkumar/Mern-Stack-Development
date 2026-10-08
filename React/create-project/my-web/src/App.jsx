@@ -1,20 +1,25 @@
 // import Hello from "./hello"
+import { useState } from "react";
 
-// function App() {
-//   return (
-//     <Hello/>
-//   )
-// }
- 
-// export default App
 import Anurag from "./anurag"
 
-function App(){
-  let counter = 0;
 
+function App(){
+  
+let[counter, setCounter] = useState(0) //(useState)it can change every value at a time
+
+// value addition
   const addValue = () =>{
-    console.log("Value addedd",Math.random())
-  }
+    
+    // counter = counter + 1;
+    setCounter(counter + 1)
+    console.log("Clicked ", counter)
+}
+// value deletion
+
+const removeValue = () => {
+  setCounter(counter - 1)
+}
 
   return(
     <>
@@ -22,9 +27,11 @@ function App(){
     <h2>Kaise ho aap sabhi</h2>
 
     {/* buttons */}
-    <button onClick={addValue}>Add friends {counter}</button>
+    <button
+     onClick={addValue}>Add friends {counter}</button>
     <br />
-    <button>Remove friends</button>
+    <button onClick={removeValue}>Remove friends {counter} </button>
+    <p>Total value : {counter}</p>
     </>
   )
 }
