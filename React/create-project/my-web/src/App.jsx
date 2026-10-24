@@ -12,8 +12,14 @@ let[counter, setCounter] = useState(0) //(useState)it can change every value at 
   const addValue = () =>{
     
     // counter = counter + 1;
-    setCounter(counter + 1)
-    console.log("Clicked ", counter)
+    // setCounter(counter + 1)
+    // console.log("Clicked ", counter)
+
+    // but if you should print +4 then
+    setCounter(prevCounter => prevCounter +1)
+    setCounter(prevCounter => prevCounter +1)
+    setCounter(prevCounter => prevCounter +1)
+    setCounter(prevCounter => prevCounter +1)
 }
 // value deletion
 
