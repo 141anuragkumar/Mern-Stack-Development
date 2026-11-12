@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Signup form</title>
+</head>
+<body>
+    
+    <form action="/Signup" method="post">
+        <h2>Signup form</h2>
+
+        <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required minlength="2" autocomplete="name" >
+
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="Email" id="Email" name="Email" required minlength="5" autocomplete="email">
+        </div>
+        
+        <div class="form-group">
+            <label for="password">password</label>
+            <input type="text" id="password" name="password" required minlength="5" autocomplete="new-password">
+        </div>
+        
+        <div class="form-group">
+            <lable for="dob">date-of-birth</lable>
+            <input type="date" id="dob" name="dob">
+        </div>
+        
+        <lable>
+            <input type="checkbox" name="term" required>
+            term and condition are always follows
+        </lable>
+
+        <button type="submit">Creater Account</button>
+    </form>
+
+</body>
+</html>
+
+<!-- 
+name
+email
+password
+dob
+chexkbox 
+submit -->
